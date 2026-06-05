@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ContextPilot",
+  "version": "0.1.0",
+  "identifier": "com.contextpilot.app",
+  "build": {
+    "beforeDevCommand": "pnpm --dir .. dev:all",
+    "beforeBuildCommand": "pnpm --dir .. build",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ContextPilot",
+        "width": 1400,
+        "height": 900,
+        "resizable": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["dmg", "msi"],
+    "icon": []
+  }
+}

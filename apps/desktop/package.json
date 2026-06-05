@@ -1,0 +1,16 @@
+{
+  "name": "@contextpilot/desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@contextpilot/shared": "workspace:*"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "tsx src/server/dev-server.ts",
+    "dev:all": "tsx scripts/dev-all.ts",
+    "build": "vite build",
+    "check": "tsc -p tsconfig.json --noEmit"
+  }
+}
